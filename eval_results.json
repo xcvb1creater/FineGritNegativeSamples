@@ -1,0 +1,18 @@
+{
+  "model": "CLIP ViT-B/32",
+  "num_images": 1000,
+  "five_way_accuracy": 0.31,
+  "two_way": {
+    "random": 0.998,
+    "nn_image": 0.657,
+    "score_hard": 0.344,
+    "min_edit": 0.911
+  },
+  "mean_margin": -0.015077044000000001,
+  "pool_texts": 25010,
+  "r_at_1": 0.079,
+  "r_at_5": 0.317,
+  "r_at_10": 0.45,
+  "median_positive_rank": 14.0,
+  "runtime_sec": 1.7
+}

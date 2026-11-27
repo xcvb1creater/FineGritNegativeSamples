@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "num_images": 1000,
+  "thresholds": {
+    "tau_dup_img": 0.95,
+    "tau_dup_txt": 0.92,
+    "nn_band": [
+      0.6,
+      0.95
+    ],
+    "jaccard_easy": 0.2,
+    "jaccard_max": 0.85,
+    "delta_min_edit": 0.005,
+    "fn_margin": 0.01
+  },
+  "model": "ViT-B/32",
+  "clip_repo": "E:\\learning\\三进\\多模态小组\\论文实验\\CLIP-main",
+  "source": "E:\\learning\\三进\\多模态小组\\论文实验\\FineGritSamples\\coco5k_test",
+  "reference_images": false
+}
